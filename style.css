@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body{
+
+    background-color: rgb(209, 205, 197);
+    font-family: Nunito, sans-serif;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900px
+}
+
+p{
+    text-align: center;
+    font-weight: 999;
+    font-size: 100px;
+    color: burlywood;
+}
